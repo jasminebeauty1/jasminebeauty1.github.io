@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "sa.jasminbeauty.branches",
+        "sha256_cert_fingerprints": ["01:22:6E:52:6D:D1:35:97:7F:39:38:51:E4:4C:7C:85:E0:2B:28:18:F4:B7:07:4E:F5:C7:62:54:EC:D7:34:8C"]
+      }
+    }]
